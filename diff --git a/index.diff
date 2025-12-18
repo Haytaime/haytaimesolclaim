@@ -1,0 +1,14 @@
+diff --git a/index.html b/index.html
+--- index.html
++++ index.html
+@@ -2,9 +2,9 @@
+ <html lang="en">
+   <head>
+     <meta charset="UTF-8" />
+     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+-    <title>Claim or Burn Your SOL Securely | SOL Claiming</title>
++    <title>Claiming or Burn Your SOL Securely | SOL Claiming</title>
+     <meta name="description" content="Claim or burn your SOL tokens securely via Phantom. Traceable transactions, transparent fees, and open-source smart contracts.">
+     <meta name="author" content="SOL Claiming" />
+ 
+     
